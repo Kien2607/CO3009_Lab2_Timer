@@ -1,0 +1,6 @@
+.settings/
+.setting/
+Debug/
+*.cproject
+*.mxproject
+*.ld
